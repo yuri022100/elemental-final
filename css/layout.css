@@ -1,5 +1,5 @@
 .header {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -9,10 +9,35 @@
     justify-content: space-between;
     align-items: center;
 
-    padding: 0 40px;
+    padding: 0 60px;
     background-color: #07060C;
 
     z-index: 10;
+}
+
+.logo img {
+    width: 190px;
+    height: auto;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    height: 92px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #9741E8;
 }
 
 .hero {
@@ -20,11 +45,9 @@
 
     background-image:
         linear-gradient(to bottom,
-            rgba(7, 6, 12, 0) 55%,
-            rgba(7, 6, 12, 0.45) 78%,
-            rgba(7, 6, 12, 0.9) 100%),
+            rgba(7, 6, 12, 0) 70%,
+            #07060C 100%),
         url("../images/hero.png");
-
     background-size: cover;
     background-position: center 20%;
     background-repeat: no-repeat;
@@ -33,5 +56,577 @@
 }
 
 .hero-content {
+    position: absolute;
+    left: 4%;
+    bottom: 70px;
+    z-index: 2;
+    color: white;
+
     animation: fadeUp 1s ease-out forwards;
+}
+
+.hero-content h1 {
+    font-size: 88px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 25px;
+    line-height: 1.25;
+}
+
+.hero-title {
+    font-size: 88px;
+    line-height: 1.25;
+}
+
+.hero-subtitle {
+    font-size: 25px;
+    line-height: 1.25;
+}
+
+.different {
+    width: 100%;
+    min-height: 1562px;
+    background-color: #07060C;
+    padding-top: 160px;
+    border: none;
+}
+
+.different-title {
+    text-align: center;
+    color: white;
+}
+
+.section-title {
+    font-size: 62px;
+    line-height: 1.25;
+}
+
+.section-subtitle {
+    font-size: 25px;
+    line-height: 1.25;
+    margin-top: 13px;
+}
+
+.different-cards {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    margin-top: 220px;
+}
+
+.flip-card {
+    width: 565px;
+    height: 490px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 40px;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+    overflow: hidden;
+}
+
+
+.ember-group .flip-card-front {
+    background: linear-gradient(to bottom left,
+            #FD7202 0%,
+            #A80C11 100%);
+    box-shadow: 0 41px 113.5px -21px rgba(220, 55, 25, 0.42);
+}
+
+.wade-group .flip-card-front {
+    background: linear-gradient(to bottom right,
+            #1C6CDD 0%,
+            #01196C 100%);
+    box-shadow: 0 41px 113.5px -21px rgba(18, 97, 238, 0.38);
+}
+
+.ember-group .flip-card-back {
+    background-color: #E64A19;
+}
+
+.wade-group .flip-card-back {
+    background-color: #1F5FD1;
+}
+
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transform: rotateY(180deg);
+    overflow: hidden;
+    border-radius: 40px;
+}
+
+.back-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 40px;
+    transform: scale(1.04);
+}
+
+.back-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(7, 6, 12, 0.75);
+}
+
+.back-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    padding: 55px 50px 45px;
+}
+
+.back-content-ember {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 70px;
+    row-gap: 100px;
+    align-content: center;
+}
+
+.back-content-wade {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 70px;
+    row-gap: 100px;
+    align-content: center;
+}
+
+.back-item h4 {
+    font-family: "Lilita One", sans-serif;
+    font-size: 28px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.back-item p {
+    font-size: 25px;
+    line-height: 1.25;
+    color: white;
+}
+
+.ember-back .back-item h4 {
+    color: #FFC96C;
+}
+
+.wade-back .back-item h4 {
+    color: #A9D6FF;
+}
+
+.wade-back .back-overlay {
+    background: rgba(7, 6, 12, 0.55);
+}
+
+.character-image {
+    position: absolute;
+}
+
+.ember-front .character-image {
+    width: 320px;
+    left: -20px;
+    bottom: -100px;
+}
+
+.wade-front .character-image {
+    width: 380px;
+    right: -60px;
+    bottom: -80px;
+}
+
+.character-name {
+    position: absolute;
+    top: 80px;
+    color: white;
+    font-family: "Lilita One", sans-serif;
+    font-size: 50px;
+    line-height: 1.25;
+}
+
+.ember-front .character-name {
+    right: 70px;
+    text-align: center;
+    color: #FFC96C;
+}
+
+.wade-front .character-name {
+    left: 70px;
+    text-align: center;
+    color: #A9D6FF;
+}
+
+.character-line {
+    position: absolute;
+    bottom: 35px;
+    color: white;
+    font-size: 20px;
+    line-height: 2.25;
+}
+
+.ember-front .character-line {
+    right: 70px;
+}
+
+.wade-front .character-line {
+    left: 70px;
+}
+
+
+
+/* ===== WE MEET ===== */
+
+.meet {
+    min-height: 1032px;
+    background-color: #07060C;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 84px;
+    border: none;
+}
+
+.meet-image {
+    width: 824px;
+    height: 580px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.meet-inner {
+    width: 1505px;
+    display: flex;
+    align-items: center;
+    gap: 84px;
+}
+
+.meet-text {
+    width: 595px;
+}
+
+.meet-text .section-subtitle {
+    margin-top: 13px;
+    white-space: nowrap;
+}
+
+.meet-quote {
+    margin-top: 70px;
+    padding-left: 16px;
+    border-left: 1px solid white;
+}
+
+
+/* ===== WE UNDERSTAND ===== */
+
+.understand {
+    height: 1186px;
+    padding: 160px;
+    background-color: #07060C;
+    color: white;
+    overflow: hidden;
+}
+
+.understand-title {
+    text-align: center;
+}
+
+.understand-cards {
+    margin-top: 80px;
+
+    display: flex;
+    gap: 64px;
+
+    width: 1760px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+}
+
+/* ===== UNDERSTAND SCROLL ===== */
+
+.understand-cards {
+    margin-top: 80px;
+    margin-left: -160px;
+    padding-left: 160px;
+    padding-right: 160px;
+    padding-bottom: 60px;
+
+    display: flex;
+    gap: 64px;
+
+    width: calc(100% + 320px);
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+}
+
+/* 스크롤바 전체 높이 */
+.understand-cards::-webkit-scrollbar {
+    height: 8px;
+}
+
+/* 스크롤바 바탕 */
+.understand-cards::-webkit-scrollbar-track {
+    background: #1F1F1F;
+    border-radius: 20px;
+    margin-left: 160px;
+    margin-right: 160px;
+}
+
+/* 움직이는 그라데이션 바 */
+.understand-cards::-webkit-scrollbar-thumb {
+    background: linear-gradient(to right,
+            #FD7202 0%,
+            rgba(151, 65, 232, 0.94) 53%,
+            #1C6CDD 100%);
+
+    border-radius: 20px;
+}
+
+.scene-card {
+    width: 706px;
+    flex-shrink: 0;
+}
+
+.scene-card img {
+    width: 706px;
+    height: 449px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+
+
+/* ===== WE CAN TOUCH ===== */
+
+.touch {
+    width: 100%;
+    height: 1575px;
+    background-color: #07060C;
+    padding-top: 100px;
+}
+
+.touch-visual {
+    width: 100%;
+    height: 1294px;
+
+    background-image: url("../images/touch.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.touch-text {
+    width: 724px;
+    margin-bottom: 70px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+
+    text-align: center;
+    color: white;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* TOUCH 이미지 위에 위·아래가 어두워지는 그라데이션 레이어 */
+.touch-visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* touch 이미지 영역 전체를 덮음 */
+
+    background: linear-gradient(to bottom,
+            #07060C 0%,
+            rgba(7, 6, 12, 0) 27%,
+            rgba(7, 6, 12, 0) 68%,
+            #07060C 100%);
+}
+
+.touch-divider {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.touch-divider-image {
+    width: 1000px;
+    height: auto;
+    display: block;
+}
+
+
+
+/* ===== SOUND ===== */
+
+.sound {
+    width: 100%;
+    height: 1038px;
+
+    background-image: url("../images/BG.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* BG.jpg 위에만 덮이는 그라데이션 */
+.sound::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(to bottom,
+            #000000 0%,
+            rgba(7, 6, 12, 0.3) 68%,
+            #07060C 100%);
+}
+
+/* SOUND 배경 전체를 한 번 더 어둡게 덮는 레이어 */
+.sound::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.sound-inner {
+    width: 1445.65px;
+    height: 654px;
+
+    margin-top: 210px;
+
+    display: flex;
+    align-items: center;
+    gap: 74px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.sound-album {
+    width: 856.65px;
+    height: 619px;
+    flex-shrink: 0;
+}
+
+.sound-album img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.sound-text {
+    width: 515px;
+    height: 654px;
+
+    display: flex;
+    flex-direction: column;
+
+    color: white;
+
+    position: relative;
+    top: 20px;
+    /* 글자 묶음만 아래로 내림 */
+}
+
+
+/* ===== FOOTER ===== */
+
+.footer {
+    width: 100%;
+    height: 319px;
+    padding: 80px 160px;
+    background-color: #07060C;
+}
+
+.footer-inner {
+    width: 100%;
+    height: 182px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info {
+    width: 158px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-credits {
+    width: 300px;
+    /* 글자가 이상하게 줄바꿈되지 않게 */
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-right {
+    width: 366px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 40px;
 }

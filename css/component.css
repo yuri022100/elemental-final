@@ -1,0 +1,271 @@
+.character-quote {
+    margin-top: 120px;
+    width: 565px;
+    font-size: 25px;
+    line-height: 1.5;
+    color: white;
+}
+
+.character-credit {
+    margin-top: 18px;
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.ember-group .character-quote,
+.ember-group .character-credit {
+    position: relative;
+    left: -40px;
+}
+
+.wade-group .character-quote,
+.wade-group .character-credit {
+    position: relative;
+    right: -50px;
+    text-align: right;
+}
+
+
+
+/* ===== WE MEET ===== */
+
+.meet-quote p {
+    font-size: 25px;
+    line-height: 1.5;
+    color: white;
+}
+
+/* WADE만 글자 크기 20px */
+.meet-quote .meet-credit {
+    font-size: 20px;
+}
+
+.meet-quote p+p {
+    margin-top: 30px;
+}
+
+.meet-credit {
+    font-size: 20px;
+}
+
+
+
+/* ===== UNDERSTAND CARD TEXT ===== */
+
+.scene-number {
+    display: block;
+    margin-top: 30px;
+
+    font-family: "Aclonica", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: 0;
+    color: white;
+}
+
+.scene-info h3 {
+    margin-top: 13px;
+    font-family: "Lilita One", sans-serif;
+    font-size: 40px;
+    line-height: 1.25;
+    color: white;
+}
+
+.scene-info p {
+    margin-top: 13px;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+    color: white;
+}
+
+
+
+/* ===== TOUCH TEXT ===== */
+
+.touch-quote {
+    font-size: 25px;
+    line-height: 1.5;
+    color: white;
+}
+
+.touch-credit {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+
+
+/* ===== SOUND TEXT ===== */
+
+.sound-text {
+    color: white;
+}
+
+.sound-title h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 45px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: white;
+}
+
+.sound-title p {
+    margin-top: 6px;
+    margin-left: 28px;
+    /* 음표를 제외한 Steal the Show 시작 위치에 맞춤 */
+
+    font-size: 25px;
+    line-height: 1.25;
+    color: #A6A6A6;
+}
+
+.sound-quote {
+    margin-top: 60px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    /* 인용문 → EMBER */
+}
+
+.sound-quote p {
+    font-size: 25px;
+    line-height: 1.4;
+    color: white;
+}
+
+.sound-quote .sound-credit {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.sound-button {
+    width: 366px;
+    height: 87px;
+    margin-top: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid white;
+    border-radius: 80px;
+
+    font-family: "42dot Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+
+    color: white;
+    text-decoration: none;
+
+    position: relative;
+    top: 10px;
+    /* 버튼만 아래로 이동 */
+
+    transition: background-color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.sound-button:hover {
+    background-color: #9741E8;
+    border-color: #9741E8;
+}
+
+.sound-line {
+    width: 100%;
+    height: 2px;
+
+    margin-top: 68px;
+
+    background-color: rgb(255, 255, 255);
+}
+
+.sound-ending {
+    margin-top: 68px;
+
+    font-size: 25px;
+    line-height: 1.25;
+    color: white;
+}
+
+
+
+/* ===== FOOTER TEXT ===== */
+
+/* 왼쪽 */
+.footer-logo {
+    width: 90px;
+    height: auto;
+    display: block;
+}
+
+.footer-info p {
+    font-family: "42dot Sans", sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    color: #A6A6A6;
+}
+
+
+/* 가운데 */
+.footer-credits {
+    color: #A6A6A6;
+}
+
+.footer-credits p {
+    font-family: "42dot Sans", sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    color: #A6A6A6;
+}
+
+.footer-credits .footer-title {
+    color: #A6A6A6;
+    font-weight: 500;
+}
+
+
+/* 오른쪽 */
+.footer-made {
+    text-align: right;
+}
+
+.footer-made p {
+    font-family: "42dot Sans", sans-serif;
+    font-size: 15px;
+    line-height: 23px;
+    color: #A6A6A6;
+}
+
+/* Back to top 버튼 */
+.back-top {
+    width: 300px;
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid white;
+    border-radius: 80px;
+
+    font-family: "42dot Sans", sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+
+    color: white;
+    text-decoration: none;
+
+    background-color: transparent;
+
+    transition: background-color 0.3s ease;
+}
+
+.back-top:hover {
+    background-color: #9741E8;
+}

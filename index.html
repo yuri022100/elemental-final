@@ -7,13 +7,18 @@
 
     <title>elemental</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lilita+One&display=swap"
-        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+    <link
+        href="https://fonts.googleapis.com/css2?family=Aclonica&family=Inter:wght@400;500;600;700&family=Lilita+One&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/common.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/component.css">
+    <link rel="stylesheet" href="css/utility.css">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
 
@@ -39,12 +44,12 @@
 
             <div class="hero-content">
 
-                <h1>
+                <h1 class="hero-title">
                     WE ARE DIFFERENT.<br>
                     BUT WE CAN TOUCH.
                 </h1>
 
-                <p>
+                <p class="hero-subtitle">
                     Fire and water, moving closer one moment at a time.
                 </p>
 
@@ -52,6 +57,391 @@
 
         </section>
 
+
+
+        <!-- ===== 02. WE ARE DIFFERENT ===== -->
+        <section class="different" id="different">
+
+            <!-- 제목 -->
+            <div class="different-title">
+                <h2 class="section-title">WE ARE DIFFERENT</h2>
+
+                <p class="section-subtitle">
+                    Different worlds, different tempers, different ways of feeling.
+                </p>
+            </div>
+
+
+            <!-- 카드 2개 -->
+            <div class="different-cards">
+
+
+                <!-- ===== EMBER ===== -->
+                <div class="character-group ember-group">
+
+                    <div class="flip-card">
+
+                        <div class="flip-card-inner">
+
+
+                            <!-- EMBER 앞면 -->
+                            <div class="flip-card-front ember-front">
+
+                                <img src="images/ember.png" alt="Ember" class="character-image">
+
+                                <h3 class="character-name">
+                                    EMBER<br>
+                                    FIRE
+                                </h3>
+
+                                <p class="character-line">
+                                    “I’m Ember.”
+                                </p>
+
+                            </div>
+
+
+                            <!-- EMBER 뒷면 -->
+                            <div class="flip-card-back ember-back">
+
+                                <img src="images/ember-back-bg.png" alt="Ember home" class="back-image">
+
+                                <div class="back-overlay"></div>
+
+                                <div class="back-content back-content-ember">
+
+                                    <div class="back-item">
+                                        <h4>HOME</h4>
+                                        <p>Firetown</p>
+                                    </div>
+
+                                    <div class="back-item">
+                                        <h4>PERSONALITY</h4>
+                                        <p>Fiery, dutiful</p>
+                                    </div>
+
+                                    <div class="back-item">
+                                        <h4>FEELINGS</h4>
+                                        <p>Holds them in</p>
+                                    </div>
+
+                                    <div class="back-item">
+                                        <h4>FAMILY</h4>
+                                        <p>Heir to the shop</p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                        </div> <!-- flip-card-inner -->
+
+                    </div> <!-- flip-card -->
+
+
+                    <!-- EMBER 카드 밑 문장 -->
+                    <p class="character-quote">
+                        “Getting to do what you want is a luxury<br>
+                        and not for people like me.”
+                    </p>
+
+                    <p class="character-credit">
+                        — EMBER
+                    </p>
+
+                </div> <!-- ember-group -->
+
+
+
+                <!-- ===== WADE ===== -->
+                <div class="character-group wade-group">
+
+                    <div class="flip-card">
+
+                        <div class="flip-card-inner">
+
+
+                            <!-- WADE 앞면 -->
+                            <div class="flip-card-front wade-front">
+
+                                <img src="images/wade.png" alt="Wade" class="character-image">
+
+                                <h3 class="character-name">
+                                    WADE<br>
+                                    WATER
+                                </h3>
+
+                                <p class="character-line">
+                                    “I’m Wade.”
+                                </p>
+
+                            </div>
+
+
+                            <!-- WADE 뒷면 -->
+                            <div class="flip-card-back wade-back">
+
+                                <img src="images/wade-back-bg.jpg" alt="Wade home" class="back-image">
+
+                                <div class="back-overlay"></div>
+
+                                <div class="back-content back-content-wade">
+
+                                    <div class="back-item">
+                                        <h4>HOME</h4>
+                                        <p>City high-rise</p>
+                                    </div>
+
+                                    <div class="back-item">
+                                        <h4>PERSONALITY</h4>
+                                        <p>Gentle, tearful</p>
+                                    </div>
+
+                                    <div class="back-item">
+                                        <h4>FEELINGS</h4>
+                                        <p>Lets them flow</p>
+                                    </div>
+
+                                    <div class="back-item">
+                                        <h4>FAMILY</h4>
+                                        <p>Open-hearted</p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                        </div> <!-- flip-card-inner -->
+
+                    </div> <!-- flip-card -->
+
+
+                    <!-- WADE 카드 밑 문장 -->
+                    <p class="character-quote">
+                        “Why does anyone get to tell you what<br>
+                        you can do in your life?”
+                    </p>
+
+                    <p class="character-credit">
+                        — WADE
+                    </p>
+
+                </div> <!-- wade-group -->
+
+
+            </div> <!-- different-cards -->
+
+        </section>
+
+
+
+        <!-- ===== 03. WE MEET ===== -->
+        <section class="meet" id="meet">
+
+            <div class="meet-inner">
+
+                <img src="images/meet.jpg" alt="Ember and Wade meet" class="meet-image">
+
+                <div class="meet-text">
+
+                    <h2 class="section-title">WE MEET</h2>
+
+                    <p class="section-subtitle">
+                        One burst pipe, and water flows into a world of fire.
+                    </p>
+
+                    <div class="meet-quote">
+
+                        <p>
+                            “Any chance you’re free tomorrow to<br>
+                            hang out with a water guy?”
+                        </p>
+
+                        <p>
+                            “You smiled! I saw it!”
+                        </p>
+
+                        <p class="meet-credit">— WADE</p>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <!-- ===== 04. WE UNDERSTAND ===== -->
+        <section class="understand" id="understand">
+
+            <div class="understand-title">
+                <h2 class="section-title">WE UNDERSTAND</h2>
+
+                <p class="section-subtitle">
+                    The more time they spend together, the more they see each other.
+                </p>
+            </div>
+
+            <div class="understand-cards">
+
+                <!-- 01 -->
+                <div class="scene-card">
+                    <img src="images/scene-1.jpg" alt="Ember and Wade together">
+
+                    <div class="scene-info">
+                        <span class="scene-number">01</span>
+                        <h3>Side by Side</h3>
+                        <p>Ember and Wade find out they make a good team.</p>
+                    </div>
+                </div>
+
+                <!-- 02 -->
+                <div class="scene-card">
+                    <img src="images/scene-2.jpg" alt="Dinner with Wade's family">
+
+                    <div class="scene-info">
+                        <span class="scene-number">02</span>
+                        <h3>Dinner with Wade's Family</h3>
+                        <p>Ember sees a family that lets every feeling show.</p>
+                    </div>
+                </div>
+
+                <!-- 03 -->
+                <div class="scene-card">
+                    <img src="images/scene-3.jpg" alt="Ember and Wade">
+
+                    <div class="scene-info">
+                        <span class="scene-number">03</span>
+                        <h3>The Vivisteria</h3>
+                        <p>Ember finally sees the flower she dreamed of.</p>
+                    </div>
+                </div>
+
+                <!-- 04 -->
+                <div class="scene-card">
+                    <img src="images/scene-4.jpg" alt="Ember and Wade almost touching">
+
+                    <div class="scene-info">
+                        <span class="scene-number">04</span>
+                        <h3>One Step Closer</h3>
+                        <p>Fire and water reach for each other, almost touching.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ===== 05. WE CAN TOUCH ===== -->
+        <section class="touch" id="touch">
+
+            <div class="touch-visual">
+
+                <div class="touch-text">
+
+                    <h2 class="section-title">WE CAN TOUCH</h2>
+
+                    <p class="touch-quote">
+                        “There are a million reasons why this can’t work.<br>
+                        A million nos. But there’s also one yes: we touched.”
+                    </p>
+
+                    <p class="touch-credit">— WADE</p>
+
+                </div> <!-- touch-text -->
+
+            </div> <!-- touch-visual -->
+
+            <div class="touch-divider">
+                <img src="images/divider.png" alt="" class="touch-divider-image">
+            </div>
+
+        </section>
+
+
+
+        <!-- ===== 06. SOUND OF US ===== -->
+        <section class="sound" id="sound">
+
+            <div class="sound-inner">
+
+                <div class="sound-album">
+                    <img src="images/album.png" alt="Elemental soundtrack album">
+                </div>
+
+                <div class="sound-text">
+
+                    <div class="sound-title">
+                        <h2>♪ Steal the Show</h2>
+                        <p>Lauv</p>
+                    </div>
+
+                    <div class="sound-quote">
+                        <p>“I want to explore the world with you,<br>Wade Ripple.”</p>
+                        <p class="sound-credit">— EMBER</p>
+                    </div>
+
+                    <a href="#" class="sound-button">
+                        ▶ Listen on YouTube
+                    </a>
+
+                    <div class="sound-line"></div>
+
+                    <p class="sound-ending">
+                        The story ends, but the feeling stays.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer">
+
+            <div class="footer-inner">
+
+                <!-- 왼쪽 -->
+                <div class="footer-info">
+                    <img src="images/logo.png" alt="Elemental" class="footer-logo">
+                    <p>Elemental (2023)</p>
+                    <p>Disney · Pixar</p>
+                    <p>Directed by Peter Sohn</p>
+                </div>
+
+                <!-- 가운데 -->
+                <div class="footer-credits">
+                    <p class="footer-title">IMAGE CREDITS</p>
+                    <p>Film stills & poster — Disney · Pixar</p>
+                    <p>Backgrounds — Pinterest</p>
+                    <p>Album cover — Walt Disney Records</p>
+                </div>
+
+                <!-- 오른쪽 -->
+                <div class="footer-right">
+
+                    <div class="footer-made">
+                        <p>Made by Yuri Choi</p>
+                        <p>202520327</p>
+                    </div>
+
+                    <a href="#top" class="back-top">
+                        Back to top ↑
+                    </a>
+
+                </div>
+
+            </div>
+
+        </footer>
     </main>
 </body>
 

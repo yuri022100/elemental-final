@@ -1428,3 +1428,12 @@ main .different-cards .flip-card-inner::-webkit-scrollbar {
         mask-image: var(--sound-fade);
     }
 }
+
+/* 모바일에서는 불씨와 물방울 장식 숨기기 */
+@media (max-width: 767px) {
+
+    .ember-effects,
+    .water-effects {
+        display: none;
+    }
+}

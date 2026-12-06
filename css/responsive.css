@@ -1402,11 +1402,14 @@
 
     /* 캐릭터 카드 스크롤바 숨기기 */
     .flip-card-inner {
-        scrollbar-width: none;
+        scrollbar-width: none !important;
+        -ms-overflow-style: none;
     }
 
     .flip-card-inner::-webkit-scrollbar {
-        display: none;
+        display: none !important;
+        width: 0;
+        height: 0;
     }
 
 }

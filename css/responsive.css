@@ -1411,3 +1411,20 @@ main .different-cards .flip-card-inner::-webkit-scrollbar {
     height: 0 !important;
     width: 0 !important;
 }
+
+@media (max-width: 767px) {
+    main {
+        background-color: #07060c;
+    }
+
+    .sound {
+        --sound-fade: linear-gradient(to bottom,
+                transparent,
+                black 48px,
+                black calc(100% - 48px),
+                transparent);
+
+        -webkit-mask-image: var(--sound-fade);
+        mask-image: var(--sound-fade);
+    }
+}

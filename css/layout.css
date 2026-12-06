@@ -1,3 +1,4 @@
+/* 상단 고정 헤더의 크기와 배치 */
 .header {
     position: fixed;
     top: 0;
@@ -10,16 +11,20 @@
     align-items: center;
 
     padding: 0 60px;
-    background-color: #07060C;
 
+    /* 헤더의 반투명 배경과 흐림 효과 */
+    background-color: rgba(7, 6, 12, 0.75);
+    backdrop-filter: blur(12px);
     z-index: 10;
 }
 
+/* 로고 이미지 크기 */
 .logo img {
     width: 190px;
     height: auto;
 }
 
+/* 메뉴의 가로 정렬과 간격 */
 .menu {
     display: flex;
     align-items: center;
@@ -27,19 +32,21 @@
     height: 92px;
 }
 
+/* 메뉴의 글자 크기, 색상 및 색상 전환 효과 */
 .menu a {
     color: white;
     text-decoration: none;
-    font-family: "Inter", sans-serif;
     font-size: 24px;
     font-weight: 400;
     transition: color 0.3s;
 }
 
+/* 마우스를 올리면 메뉴 색상 변경 */
 .menu a:hover {
     color: #9741E8;
 }
 
+/* 메인 화면의 높이, 배경 이미지, 그라데이션 설정 */
 .hero {
     height: 100vh;
 
@@ -55,6 +62,7 @@
     position: relative;
 }
 
+/* 메인 문구의 위치와 등장 효과 */
 .hero-content {
     position: absolute;
     left: 4%;
@@ -65,27 +73,24 @@
     animation: fadeUp 1s ease-out forwards;
 }
 
+/* 메인 제목의 글자 크기와 간격 */
 .hero-content h1 {
     font-size: 88px;
     line-height: 1.25;
     margin-bottom: 20px;
 }
 
+/* 메인 설명 문구의 글자 크기와 줄 간격 */
 .hero-content p {
     font-size: 25px;
     line-height: 1.25;
 }
 
-.hero-title {
-    font-size: 88px;
-    line-height: 1.25;
-}
 
-.hero-subtitle {
-    font-size: 25px;
-    line-height: 1.25;
-}
 
+/* ===== WE ARE DIFFERENT ===== */
+
+/* 캐릭터 소개 섹션의 높이와 여백 */
 .different {
     width: 100%;
     min-height: 1562px;
@@ -94,231 +99,43 @@
     border: none;
 }
 
+/* 섹션 제목 가운데 정렬 */
 .different-title {
     text-align: center;
     color: white;
 }
 
-.section-title {
-    font-size: 62px;
-    line-height: 1.25;
-}
-
-.section-subtitle {
-    font-size: 25px;
-    line-height: 1.25;
-    margin-top: 13px;
-}
-
+/* 캐릭터 카드의 가로 배치와 간격 */
 .different-cards {
     display: flex;
     justify-content: center;
     gap: 200px;
     margin-top: 220px;
-}
-
-.flip-card {
-    width: 565px;
-    height: 490px;
-    perspective: 1000px;
-}
-
-.flip-card-inner {
-    width: 100%;
-    height: 100%;
     position: relative;
-    transition: transform 0.6s;
-    transform-style: preserve-3d;
 }
 
-.flip-card:hover .flip-card-inner {
-    transform: rotateY(180deg);
-}
-
-.flip-card-front,
-.flip-card-back {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
-    border-radius: 40px;
-}
-
-.flip-card-back {
-    transform: rotateY(180deg);
-    overflow: hidden;
-}
-
-
-.ember-group .flip-card-front {
-    background: linear-gradient(to bottom left,
-            #FD7202 0%,
-            #A80C11 100%);
-    box-shadow: 0 41px 113.5px -21px rgba(220, 55, 25, 0.42);
-}
-
-.wade-group .flip-card-front {
-    background: linear-gradient(to bottom right,
-            #1C6CDD 0%,
-            #01196C 100%);
-    box-shadow: 0 41px 113.5px -21px rgba(18, 97, 238, 0.38);
-}
-
-.ember-group .flip-card-back {
-    background-color: #E64A19;
-}
-
-.wade-group .flip-card-back {
-    background-color: #1F5FD1;
-}
-
-.flip-card-back {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    transform: rotateY(180deg);
-    overflow: hidden;
-    border-radius: 40px;
-}
-
-.back-image {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 40px;
-    transform: scale(1.04);
-}
-
-.back-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(7, 6, 12, 0.75);
-}
-
-.back-content {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    padding: 55px 50px 45px;
-}
-
-.back-content-ember {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 70px;
-    row-gap: 100px;
-    align-content: center;
-}
-
-.back-content-wade {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 70px;
-    row-gap: 100px;
-    align-content: center;
-}
-
-.back-item h4 {
-    font-family: "Lilita One", sans-serif;
-    font-size: 28px;
-    line-height: 1.25;
-    margin-bottom: 12px;
-}
-
-.back-item p {
-    font-size: 25px;
-    line-height: 1.25;
-    color: white;
-}
-
-.ember-back .back-item h4 {
-    color: #FFC96C;
-}
-
-.wade-back .back-item h4 {
-    color: #A9D6FF;
-}
-
-.wade-back .back-overlay {
-    background: rgba(7, 6, 12, 0.55);
-}
-
-.character-image {
-    position: absolute;
-}
-
-.ember-front .character-image {
-    width: 320px;
-    left: -20px;
-    bottom: -100px;
-}
-
-.wade-front .character-image {
-    width: 380px;
-    right: -60px;
-    bottom: -80px;
-}
-
-.character-name {
-    position: absolute;
-    top: 80px;
-    color: white;
-    font-family: "Lilita One", sans-serif;
-    font-size: 50px;
-    line-height: 1.25;
-}
-
-.ember-front .character-name {
-    right: 70px;
-    text-align: center;
-    color: #FFC96C;
-}
-
-.wade-front .character-name {
-    left: 70px;
-    text-align: center;
-    color: #A9D6FF;
-}
-
-.character-line {
-    position: absolute;
-    bottom: 35px;
-    color: white;
-    font-size: 20px;
-    line-height: 2.25;
-}
-
-.ember-front .character-line {
-    right: 70px;
-}
-
-.wade-front .character-line {
-    left: 70px;
+/* 캐릭터 이미지와 장식 효과의 위치 기준 */
+.character-group {
+    position: relative;
+    overflow: visible;
 }
 
 
 
 /* ===== WE MEET ===== */
 
+/* 섹션 전체 높이와 가운데 정렬 */
 .meet {
     min-height: 1032px;
     background-color: #07060C;
     color: white;
-
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 84px;
     border: none;
 }
 
+/* 장면 이미지 크기와 모서리 */
 .meet-image {
     width: 824px;
     height: 580px;
@@ -326,6 +143,7 @@
     border-radius: 40px;
 }
 
+/* 이미지와 텍스트의 가로 배치 및 간격 */
 .meet-inner {
     width: 1505px;
     display: flex;
@@ -333,15 +151,17 @@
     gap: 84px;
 }
 
+/* 텍스트 영역 너비 */
 .meet-text {
     width: 595px;
 }
 
+/* 설명 문구의 줄바꿈 방지 */
 .meet-text .section-subtitle {
-    margin-top: 13px;
     white-space: nowrap;
 }
 
+/* 대사 영역의 여백과 왼쪽 구분선 */
 .meet-quote {
     margin-top: 70px;
     padding-left: 16px;
@@ -351,6 +171,7 @@
 
 /* ===== WE UNDERSTAND ===== */
 
+/* 섹션 전체 크기와 여백 */
 .understand {
     height: 1186px;
     padding: 160px;
@@ -359,26 +180,12 @@
     overflow: hidden;
 }
 
+/* 섹션 제목 가운데 정렬 */
 .understand-title {
     text-align: center;
 }
 
-.understand-cards {
-    margin-top: 80px;
-
-    display: flex;
-    gap: 64px;
-
-    width: 1760px;
-
-    overflow-x: auto;
-    overflow-y: hidden;
-
-    scroll-behavior: smooth;
-}
-
-/* ===== UNDERSTAND SCROLL ===== */
-
+/* 장면 카드의 가로 배치와 스크롤 설정 */
 .understand-cards {
     margin-top: 80px;
     margin-left: -160px;
@@ -388,21 +195,19 @@
 
     display: flex;
     gap: 64px;
-
     width: calc(100% + 320px);
 
     overflow-x: auto;
     overflow-y: hidden;
-
     scroll-behavior: smooth;
 }
 
-/* 스크롤바 전체 높이 */
+/* 스크롤바 높이 */
 .understand-cards::-webkit-scrollbar {
     height: 8px;
 }
 
-/* 스크롤바 바탕 */
+/* 스크롤바 배경과 좌우 여백 */
 .understand-cards::-webkit-scrollbar-track {
     background: #1F1F1F;
     border-radius: 20px;
@@ -410,32 +215,20 @@
     margin-right: 160px;
 }
 
-/* 움직이는 그라데이션 바 */
+/* 스크롤바의 불과 물 그라데이션 */
 .understand-cards::-webkit-scrollbar-thumb {
     background: linear-gradient(to right,
             #FD7202 0%,
             rgba(151, 65, 232, 0.94) 53%,
             #1C6CDD 100%);
-
     border-radius: 20px;
-}
-
-.scene-card {
-    width: 706px;
-    flex-shrink: 0;
-}
-
-.scene-card img {
-    width: 706px;
-    height: 449px;
-    object-fit: cover;
-    border-radius: 25px;
 }
 
 
 
 /* ===== WE CAN TOUCH ===== */
 
+/* 섹션 전체 크기와 상단 여백 */
 .touch {
     width: 100%;
     height: 1575px;
@@ -443,45 +236,39 @@
     padding-top: 100px;
 }
 
+/* 배경 이미지와 텍스트 하단 배치 */
 .touch-visual {
     width: 100%;
     height: 1294px;
-
     background-image: url("../images/touch.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     position: relative;
-
     display: flex;
     justify-content: center;
     align-items: flex-end;
 }
 
+/* 제목과 대사의 가운데 정렬 및 간격 */
 .touch-text {
     width: 724px;
     margin-bottom: 70px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 48px;
-
     text-align: center;
     color: white;
-
     position: relative;
     z-index: 1;
 }
 
-/* TOUCH 이미지 위에 위·아래가 어두워지는 그라데이션 레이어 */
+/* 배경 이미지 위아래의 그라데이션 효과 */
 .touch-visual::before {
     content: "";
     position: absolute;
     inset: 0;
-    /* touch 이미지 영역 전체를 덮음 */
-
     background: linear-gradient(to bottom,
             #07060C 0%,
             rgba(7, 6, 12, 0) 27%,
@@ -489,79 +276,77 @@
             #07060C 100%);
 }
 
+/* 구분선 이미지 가운데 정렬 */
 .touch-divider {
     display: flex;
     justify-content: center;
     margin-top: 80px;
 }
 
+/* 구분선 이미지 크기 */
 .touch-divider-image {
     width: 1000px;
     height: auto;
     display: block;
 }
 
+/* ===== SOUND OF US ===== */
 
-
-/* ===== SOUND ===== */
-
+/* 섹션 전체 크기와 배경 이미지 설정 */
 .sound {
     width: 100%;
     height: 1038px;
-
     background-image: url("../images/BG.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     position: relative;
-
     display: flex;
     justify-content: center;
     align-items: flex-start;
 }
 
-/* BG.jpg 위에만 덮이는 그라데이션 */
-.sound::before {
+/* 배경 효과의 공통 위치 설정 */
+.sound::before,
+.sound::after {
     content: "";
     position: absolute;
     inset: 0;
+}
 
+/* 배경 위아래의 그라데이션 효과 */
+.sound::before {
     background: linear-gradient(to bottom,
             #000000 0%,
             rgba(7, 6, 12, 0.3) 68%,
             #07060C 100%);
 }
 
-/* SOUND 배경 전체를 한 번 더 어둡게 덮는 레이어 */
+/* 배경 전체를 어둡게 조절 */
 .sound::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-
     background-color: rgba(0, 0, 0, 0.5);
 }
 
+/* 앨범 이미지와 텍스트의 가로 배치 */
 .sound-inner {
-    width: 1445.65px;
+    width: 1446px;
     height: 654px;
-
     margin-top: 210px;
-
     display: flex;
     align-items: center;
     gap: 74px;
-
     position: relative;
     z-index: 2;
 }
 
+/* 앨범 이미지 영역의 크기 */
 .sound-album {
-    width: 856.65px;
+    width: 857px;
     height: 619px;
     flex-shrink: 0;
 }
 
+/* 앨범 이미지 비율 유지 */
 .sound-album img {
     width: 100%;
     height: 100%;
@@ -569,64 +354,60 @@
     display: block;
 }
 
+/* 노래 제목, 대사, 버튼의 세로 배치 */
 .sound-text {
     width: 515px;
     height: 654px;
-
     display: flex;
     flex-direction: column;
-
     color: white;
-
     position: relative;
     top: 20px;
-    /* 글자 묶음만 아래로 내림 */
 }
-
 
 /* ===== FOOTER ===== */
 
+/* 푸터 전체 크기와 여백 */
 .footer {
     width: 100%;
-    height: 319px;
-    padding: 80px 160px;
+    min-height: 380px;
+    padding: 250px 160px 80px;
     background-color: #07060C;
 }
 
+/* 세 정보 영역의 가로 배치 */
 .footer-inner {
     width: 100%;
     height: 182px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
+/* 정보 영역의 공통 세로 배치 */
+.footer-info,
+.footer-credits,
+.footer-right {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 영화 정보 영역의 너비와 간격 */
 .footer-info {
     width: 158px;
-    flex-shrink: 0;
-
-    display: flex;
-    flex-direction: column;
     gap: 10px;
 }
 
+/* 이미지 출처 영역의 너비와 간격 */
 .footer-credits {
     width: 300px;
-    /* 글자가 이상하게 줄바꿈되지 않게 */
-    flex-shrink: 0;
-
-    display: flex;
-    flex-direction: column;
     gap: 10px;
 }
 
+/* 제작자 정보와 버튼의 오른쪽 정렬 */
 .footer-right {
     width: 366px;
-    flex-shrink: 0;
-
-    display: flex;
-    flex-direction: column;
     align-items: flex-end;
     gap: 40px;
 }

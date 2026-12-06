@@ -1,3 +1,186 @@
+/* ===== WE ARE DIFFERENT ===== */
+
+/* ===== CHARACTER FLIP CARD ===== */
+.flip-card {
+    width: 565px;
+    height: 490px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 40px;
+}
+
+.ember-group .flip-card-front {
+    background: linear-gradient(to bottom left,
+            #FD7202 0%,
+            #A80C11 100%);
+    box-shadow: 0 41px 113.5px -21px rgba(220, 55, 25, 0.42);
+}
+
+.wade-group .flip-card-front {
+    background: linear-gradient(to bottom right,
+            #1C6CDD 0%,
+            #01196C 100%);
+    box-shadow: 0 41px 113.5px -21px rgba(18, 97, 238, 0.38);
+}
+
+.ember-group .flip-card-back {
+    background-color: #E64A19;
+}
+
+.wade-group .flip-card-back {
+    background-color: #1F5FD1;
+}
+
+/* 카드 뒷면 회전 및 넘침 방지 */
+.flip-card-back {
+    transform: rotateY(180deg);
+    overflow: hidden;
+}
+
+.back-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 40px;
+    transform: scale(1.04);
+}
+
+.back-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(7, 6, 12, 0.75);
+}
+
+.back-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    padding: 55px 50px 45px;
+}
+
+/* 캐릭터 카드 뒷면 정보를 2단으로 배치 */
+.back-content-ember,
+.back-content-wade {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 70px;
+    row-gap: 100px;
+    align-content: center;
+}
+
+/* 카드 뒷면의 정보 제목 */
+.back-item h4 {
+    font-family: "Lilita One", sans-serif;
+    font-size: 28px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+/* 카드 뒷면의 정보 설명 */
+.back-item p {
+    font-size: 25px;
+    line-height: 1.25;
+}
+
+/* 엠버 뒷면 제목 색상 */
+.ember-back .back-item h4 {
+    color: #FFC96C;
+}
+
+/* 웨이드 뒷면 제목 색상 */
+.wade-back .back-item h4 {
+    color: #A9D6FF;
+}
+
+/* 웨이드 뒷면 배경의 어두운 정도 */
+.wade-back .back-overlay {
+    background: rgba(7, 6, 12, 0.55);
+}
+
+/* 캐릭터 이미지의 공통 위치 설정 */
+.character-image {
+    position: absolute;
+}
+
+/* 엠버 이미지 크기와 위치 */
+.ember-front .character-image {
+    width: 320px;
+    left: -20px;
+    bottom: -100px;
+}
+
+/* 웨이드 이미지 크기와 위치 */
+.wade-front .character-image {
+    width: 380px;
+    right: -60px;
+    bottom: -80px;
+}
+
+/* 캐릭터 이름 공통 스타일 */
+.character-name {
+    position: absolute;
+    top: 80px;
+    font-family: "Lilita One", sans-serif;
+    font-size: 50px;
+    line-height: 1.25;
+    text-align: center;
+}
+
+/* 엠버 이름 위치와 색상 */
+.ember-front .character-name {
+    right: 70px;
+    color: #FFC96C;
+}
+
+/* 웨이드 이름 위치와 색상 */
+.wade-front .character-name {
+    left: 70px;
+    color: #A9D6FF;
+}
+
+/* 캐릭터 소개 문구 공통 스타일 */
+.character-line {
+    position: absolute;
+    bottom: 35px;
+    font-size: 20px;
+    line-height: 2.25;
+}
+
+/* 엠버 소개 문구 위치 */
+.ember-front .character-line {
+    right: 70px;
+}
+
+/* 웨이드 소개 문구 위치 */
+.wade-front .character-line {
+    left: 70px;
+}
+
+/* 캐릭터 대사의 크기와 간격 */
 .character-quote {
     margin-top: 120px;
     width: 565px;
@@ -6,6 +189,7 @@
     color: white;
 }
 
+/* 대사 출처의 크기와 굵기 */
 .character-credit {
     margin-top: 18px;
     font-size: 20px;
@@ -13,15 +197,21 @@
     color: white;
 }
 
+/* 캐릭터 대사와 출처의 공통 위치 기준 */
+.character-quote,
+.character-credit {
+    position: relative;
+}
+
+/* 엠버 대사와 출처의 위치 */
 .ember-group .character-quote,
 .ember-group .character-credit {
-    position: relative;
     left: -40px;
 }
 
+/* 웨이드 대사와 출처의 위치 및 오른쪽 정렬 */
 .wade-group .character-quote,
 .wade-group .character-credit {
-    position: relative;
     right: -50px;
     text-align: right;
 }
@@ -30,33 +220,44 @@
 
 /* ===== WE MEET ===== */
 
+/* 대사의 글자 크기와 줄 간격 */
 .meet-quote p {
     font-size: 25px;
     line-height: 1.5;
     color: white;
 }
 
-/* WADE만 글자 크기 20px */
+/* 대사 출처의 글자 크기 */
 .meet-quote .meet-credit {
     font-size: 20px;
 }
 
+/* 대사 사이의 간격 */
 .meet-quote p+p {
     margin-top: 30px;
 }
 
-.meet-credit {
-    font-size: 20px;
+
+/* ===== WE UNDERSTAND ===== */
+
+/* 장면 카드 너비와 축소 방지 */
+.scene-card {
+    width: 706px;
+    flex-shrink: 0;
 }
 
+/* 장면 이미지 크기와 모서리 설정 */
+.scene-card img {
+    width: 706px;
+    height: 449px;
+    object-fit: cover;
+    border-radius: 25px;
+}
 
-
-/* ===== UNDERSTAND CARD TEXT ===== */
-
+/* 장면 카드의 번호 스타일 */
 .scene-number {
     display: block;
     margin-top: 30px;
-
     font-family: "Aclonica", sans-serif;
     font-size: 20px;
     font-weight: 400;
@@ -65,6 +266,7 @@
     color: white;
 }
 
+/* 장면 카드의 제목 스타일 */
 .scene-info h3 {
     margin-top: 13px;
     font-family: "Lilita One", sans-serif;
@@ -73,9 +275,9 @@
     color: white;
 }
 
+/* 장면 카드의 설명 문구 스타일 */
 .scene-info p {
     margin-top: 13px;
-    font-family: "Inter", sans-serif;
     font-size: 20px;
     line-height: 1.5;
     color: white;
@@ -83,14 +285,16 @@
 
 
 
-/* ===== TOUCH TEXT ===== */
+/* ===== WE CAN TOUCH ===== */
 
+/* 대사의 글자 크기와 줄 간격 */
 .touch-quote {
     font-size: 25px;
     line-height: 1.5;
     color: white;
 }
 
+/* 대사 출처의 글자 크기와 굵기 */
 .touch-credit {
     font-size: 20px;
     font-weight: 600;
@@ -98,13 +302,9 @@
 }
 
 
+/* ===== SOUND OF US ===== */
 
-/* ===== SOUND TEXT ===== */
-
-.sound-text {
-    color: white;
-}
-
+/* 노래 제목의 폰트와 크기 */
 .sound-title h2 {
     font-family: "Inter", sans-serif;
     font-size: 45px;
@@ -113,159 +313,332 @@
     color: white;
 }
 
+/* 가수 이름의 크기와 위치 */
 .sound-title p {
     margin-top: 6px;
     margin-left: 28px;
-    /* 음표를 제외한 Steal the Show 시작 위치에 맞춤 */
-
     font-size: 25px;
     line-height: 1.25;
     color: #A6A6A6;
 }
 
+/* 대사와 출처의 세로 배치 및 간격 */
 .sound-quote {
     margin-top: 60px;
-
     display: flex;
     flex-direction: column;
-    gap: 30px;
-    /* 인용문 → EMBER */
+    gap: 10px;
 }
 
+/* 대사의 글자 크기와 줄 간격 */
 .sound-quote p {
     font-size: 25px;
     line-height: 1.4;
     color: white;
 }
 
+/* 대사 출처의 크기와 굵기 */
 .sound-quote .sound-credit {
     margin-top: 20px;
     font-size: 20px;
     font-weight: 600;
 }
 
+/* 유튜브 버튼의 위치와 글자 크기 */
 .sound-button {
+    margin-top: 180px;
+    font-size: 28px;
+    font-weight: 400;
+    align-self: flex-start;
+}
+
+/* 마지막 엔딩 문구의 위치와 글자 스타일 */
+.sound-ending {
+    position: absolute;
+    left: 50%;
+    bottom: -70px;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    font-family: "42dot Sans", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: white;
+    z-index: 2;
+}
+
+
+/* ===== 공통 버튼 ===== */
+
+/* 둥근 버튼의 크기, 테두리 및 정렬 */
+.round-button {
     width: 366px;
     height: 87px;
-    margin-top: 60px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     border: 2px solid white;
     border-radius: 80px;
-
     font-family: "42dot Sans", sans-serif;
-    font-size: 28px;
-    font-weight: 700;
-
     color: white;
     text-decoration: none;
-
-    position: relative;
-    top: 10px;
-    /* 버튼만 아래로 이동 */
-
-    transition: background-color 0.3s ease,
+    background-color: transparent;
+    transition:
+        background-color 0.3s ease,
         border-color 0.3s ease;
 }
 
-.sound-button:hover {
+/* 마우스를 올리면 버튼 배경색 변경 */
+.round-button:hover {
     background-color: #9741E8;
-    border-color: #9741E8;
+    border-color: transparent;
 }
 
-.sound-line {
-    width: 100%;
-    height: 2px;
+/* ===== FOOTER ===== */
 
-    margin-top: 68px;
-
-    background-color: rgb(255, 255, 255);
-}
-
-.sound-ending {
-    margin-top: 68px;
-
-    font-size: 25px;
-    line-height: 1.25;
-    color: white;
-}
-
-
-
-/* ===== FOOTER TEXT ===== */
-
-/* 왼쪽 */
+/* 푸터 로고 이미지 크기 */
 .footer-logo {
     width: 90px;
     height: auto;
     display: block;
 }
 
+/* 푸터 정보 문구의 공통 폰트, 크기, 색상 */
+.footer-info p,
+.footer-credits p,
+.footer-made p {
+    font-family: "42dot Sans", sans-serif;
+    font-size: 15px;
+    color: #A6A6A6;
+}
+
+/* 영화 정보 줄 간격 */
 .footer-info p {
-    font-family: "42dot Sans", sans-serif;
-    font-size: 15px;
     line-height: 24px;
-    color: #A6A6A6;
 }
 
-
-/* 가운데 */
-.footer-credits {
-    color: #A6A6A6;
-}
-
+/* 이미지 출처 줄 간격 */
 .footer-credits p {
-    font-family: "42dot Sans", sans-serif;
-    font-size: 15px;
     line-height: 22px;
-    color: #A6A6A6;
 }
 
+/* 이미지 출처 제목 굵기 */
 .footer-credits .footer-title {
-    color: #A6A6A6;
     font-weight: 500;
 }
 
-
-/* 오른쪽 */
+/* 제작자 정보 오른쪽 정렬 */
 .footer-made {
     text-align: right;
 }
 
+/* 제작자 정보 줄 간격 */
 .footer-made p {
-    font-family: "42dot Sans", sans-serif;
-    font-size: 15px;
     line-height: 23px;
-    color: #A6A6A6;
 }
 
-/* Back to top 버튼 */
+/* 맨 위로 이동하는 버튼 크기 */
 .back-top {
     width: 300px;
-    height: 80px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    border: 2px solid white;
-    border-radius: 80px;
-
-    font-family: "42dot Sans", sans-serif;
-    font-size: 25px;
+    height: 72px;
+    font-size: 24px;
     font-weight: 400;
-
-    color: white;
-    text-decoration: none;
-
-    background-color: transparent;
-
-    transition: background-color 0.3s ease;
 }
 
-.back-top:hover {
-    background-color: #9741E8;
+/* ===== FIRE & WATER EFFECTS ===== */
+
+/* 불씨와 물방울 영역의 공통 위치 설정 */
+.ember-effects,
+.water-effects {
+    position: absolute;
+    top: 80px;
+    height: 360px;
+    pointer-events: none;
+    z-index: 30;
+}
+
+/* 불씨 영역의 크기와 위치 */
+.ember-effects {
+    left: -150px;
+    width: 180px;
+}
+
+/* 물방울 영역의 크기와 위치 */
+.water-effects {
+    width: 170px;
+    left: calc(100% + 40px);
+    right: auto;
+}
+
+/* 불씨와 물방울의 공통 배치 방식 */
+.ember-effects span,
+.water-effects span {
+    position: absolute;
+    display: block;
+}
+
+/* 불씨의 색상, 모양, 빛과 움직임 */
+.ember-effects span {
+    width: 8px;
+    height: 14px;
+
+    background: linear-gradient(to top,
+            #FF5A00 0%,
+            #FF9B21 55%,
+            #FFD36A 100%);
+
+    border-radius: 50% 50% 35% 35%;
+    transform: rotate(45deg);
+
+    box-shadow:
+        0 0 8px rgba(255, 122, 0, 0.9),
+        0 0 16px rgba(255, 176, 0, 0.5);
+
+    opacity: 0.9;
+    animation: emberFloat 2.8s ease-in-out infinite;
+}
+
+/* 불씨마다 다른 크기, 위치, 시작 시간 설정 */
+.ember-effects span:nth-child(1) {
+    width: 8px;
+    height: 8px;
+    left: 5px;
+    top: 40px;
+}
+
+.ember-effects span:nth-child(2) {
+    width: 14px;
+    height: 14px;
+    left: 55px;
+    top: 90px;
+    animation-delay: 0.4s;
+}
+
+.ember-effects span:nth-child(3) {
+    width: 6px;
+    height: 6px;
+    left: 20px;
+    top: 150px;
+    animation-delay: 0.8s;
+}
+
+.ember-effects span:nth-child(4) {
+    width: 11px;
+    height: 11px;
+    left: 90px;
+    top: 185px;
+    animation-delay: 1.2s;
+}
+
+.ember-effects span:nth-child(5) {
+    width: 7px;
+    height: 7px;
+    left: 40px;
+    top: 230px;
+    animation-delay: 1.6s;
+}
+
+.ember-effects span:nth-child(6) {
+    width: 13px;
+    height: 13px;
+    left: 100px;
+    top: 270px;
+    animation-delay: 2s;
+}
+
+.ember-effects span:nth-child(7) {
+    width: 5px;
+    height: 5px;
+    left: 15px;
+    top: 310px;
+    animation-delay: 2.4s;
+}
+
+/* 불씨가 위로 떠오르면서 사라지는 효과 */
+@keyframes emberFloat {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.2;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-22px) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* 물방울의 색상, 모양, 빛과 움직임 */
+.water-effects span {
+    border-radius: 50%;
+    background: #6FDBFF;
+
+    box-shadow:
+        0 0 8px rgba(111, 219, 255, 0.9),
+        0 0 18px rgba(111, 219, 255, 0.5);
+
+    opacity: 0.85;
+    animation: waterFloat 3.2s ease-in-out infinite;
+}
+
+/* 물방울마다 다른 크기, 위치, 시작 시간 설정 */
+.water-effects span:nth-child(1) {
+    width: 8px;
+    height: 8px;
+    left: 10px;
+    top: 40px;
+}
+
+.water-effects span:nth-child(2) {
+    width: 16px;
+    height: 16px;
+    left: 70px;
+    top: 95px;
+    animation-delay: 0.6s;
+}
+
+.water-effects span:nth-child(3) {
+    width: 7px;
+    height: 7px;
+    left: 30px;
+    top: 165px;
+    animation-delay: 1.2s;
+}
+
+.water-effects span:nth-child(4) {
+    width: 13px;
+    height: 13px;
+    left: 95px;
+    top: 225px;
+    animation-delay: 1.8s;
+}
+
+.water-effects span:nth-child(5) {
+    width: 9px;
+    height: 9px;
+    left: 55px;
+    top: 290px;
+    animation-delay: 2.4s;
+}
+
+/* 물방울이 위아래로 움직이는 효과 */
+@keyframes waterFloat {
+    0% {
+        transform: translateY(0px) translateX(0px);
+        opacity: 0.55;
+    }
+
+    50% {
+        transform: translateY(-12px) translateX(4px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(0px) translateX(0px);
+        opacity: 0.55;
+    }
 }

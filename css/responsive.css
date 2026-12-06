@@ -1,0 +1,1403 @@
+/* ==== MOBILE ==== */
+
+/* ===== 모바일 화면 : 767px 이하 ===== */
+
+@media (max-width: 767px) {
+
+    /* 페이지 전체의 가로 넘침 방지 */
+    main {
+        overflow-x: clip;
+    }
+
+    /* 모바일 캐릭터 카드 높이와 여백 */
+    main .character-group .flip-card {
+        height: 380px;
+        margin: -60px auto 0;
+    }
+
+    /* 카드 회전 대신 손가락으로 가로 스크롤 */
+    main .different-cards .flip-card-inner,
+    main .different-cards .flip-card:hover .flip-card-inner {
+        display: flex;
+        align-items: flex-start;
+        width: 100%;
+        height: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        transform: none;
+        transition: none;
+    }
+
+    /* 카드 앞뒷면의 크기와 스크롤 위치 */
+    main .different-cards .flip-card-front,
+    main .different-cards .flip-card-back {
+        position: relative;
+        inset: auto;
+        flex: 0 0 100%;
+        box-sizing: border-box;
+        height: 264px;
+        margin-top: 60px;
+        transform: none;
+        scroll-snap-align: start;
+    }
+
+    /* 카드 밖으로 나오는 캐릭터 이미지 표시 */
+    main .different-cards .flip-card-front {
+        overflow: visible;
+    }
+
+    /* 카드 뒷면 정보를 2×2로 배치 */
+    main .different-cards .flip-card-back .back-content {
+        position: absolute;
+        inset: 0;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100%;
+        padding: 20px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-content: center;
+        gap: 20px 12px;
+        transform: none;
+    }
+
+    /* 카드 뒷면의 개별 정보 영역 */
+    main .different-cards .back-content .back-item {
+        position: static;
+        width: auto;
+        min-width: 0;
+    }
+
+    /* 카드 뒷면 정보 제목 */
+    main .different-cards .back-item h4 {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.25;
+    }
+
+    /* 카드 뒷면 정보 설명 */
+    main .different-cards .back-item p {
+        margin: 4px 0 0;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* 모바일 헤더의 세로 배치와 배경 흐림 효과 */
+    .header {
+        height: 64px;
+        padding: 4px 0;
+        flex-direction: column;
+        justify-content: center;
+        gap: 4px;
+        background-color: rgba(7, 6, 12, 0.6);
+        backdrop-filter: blur(12px);
+    }
+
+    /* 모바일 로고 크기 */
+    .logo img {
+        display: block;
+        width: 54px;
+        height: 24px;
+        object-fit: contain;
+    }
+
+    /* 모바일 메뉴 가운데 정렬과 간격 */
+    .menu {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    /* 모바일 메뉴 글자 크기와 줄바꿈 방지 */
+    .menu a {
+        font-size: 11px;
+        line-height: 25px;
+        white-space: nowrap;
+    }
+
+
+
+    /* ===== HERO ===== */
+
+    /* 모바일 메인 화면 크기와 배경색 */
+    .hero {
+        height: auto;
+        min-height: 0;
+        padding: 0 0 40px;
+        display: block;
+        background: #07060C;
+    }
+
+    /* 모바일 전용 배경 이미지와 그라데이션 */
+    .hero::before {
+        content: "";
+        display: block;
+        width: 100%;
+        aspect-ratio: 360 / 588;
+        max-height: 588px;
+
+        background-image:
+            linear-gradient(to bottom,
+                #000 0%,
+                rgba(2, 1, 3, 0.01) 50%,
+                #000 100%),
+            url("../images/hero-mobile.png");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+
+    /* 메인 문구를 이미지 하단 정중앙에 배치 */
+    .hero-content {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        max-width: none;
+        margin: -80px 0 0;
+        padding: 0 20px;
+        text-align: center;
+        z-index: 2;
+    }
+
+    .hero-content h1,
+    .hero-content p {
+        text-align: center;
+    }
+
+    /* 모바일 메인 제목의 크기 */
+    .hero-content .hero-title {
+        margin: 0;
+        font-size: 28px;
+        line-height: 1.25;
+    }
+
+    /* 모바일 메인 설명 문구의 크기와 간격 */
+    .hero-content .hero-subtitle {
+        margin: 8px 0 0;
+        font-size: 11px;
+        line-height: 1.25;
+    }
+
+
+
+    /* ===== WE ARE DIFFERENT ===== */
+
+    /* 섹션 제목 가운데 정렬 */
+    .different-title {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* 섹션 제목 크기 */
+    .different-title .section-title {
+        margin: 0;
+        font-size: 28px;
+        line-height: 1.25;
+    }
+
+    /* 섹션 설명 문구 크기와 간격 */
+    .different-title .section-subtitle {
+        margin: 4px 0 0;
+        font-size: 11px;
+        line-height: 1.25;
+    }
+
+    /* 캐릭터 카드의 세로 배치 */
+    .different .different-cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        width: 100%;
+        max-width: 305px;
+        margin: 16px auto 0;
+    }
+
+    /* 캐릭터 그룹 크기와 여백 */
+    .different-cards .character-group {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding-top: 60px;
+    }
+
+    /* 모바일 카드 크기와 위치 */
+    .character-group .flip-card {
+        width: 100%;
+        max-width: 304px;
+        height: 264px;
+        margin: 0 auto 56px;
+        position: relative;
+        overflow: visible;
+    }
+
+    /* 캐릭터 이미지 공통 배치 */
+    .ember-group .flip-card-front>img,
+    .wade-group .flip-card-front>img {
+        position: absolute;
+        object-fit: contain;
+        bottom: auto;
+    }
+
+    /* 엠버 이미지 크기와 위치 */
+    .ember-group .flip-card-front>img {
+        width: 157px;
+        height: 363px;
+        left: 0;
+        top: -51px;
+        right: auto;
+    }
+
+    /* 웨이드 이미지 크기와 위치 */
+    .wade-group .flip-card-front>img {
+        width: 148px;
+        height: 365px;
+        right: 4px;
+        top: -52px;
+        left: auto;
+    }
+
+    /* 카드 이름과 소개 문구의 공통 배치 */
+    .different-cards .flip-card-front .character-name,
+    .different-cards .flip-card-front .character-line {
+        position: absolute;
+        width: 44%;
+        margin: 0;
+        text-align: center;
+        transform: none;
+        line-height: 1.25;
+    }
+
+    /* 캐릭터 이름의 크기와 위치 */
+    .different-cards .flip-card-front .character-name {
+        top: 36px;
+        bottom: auto;
+        font-size: 32px;
+    }
+
+    /* 캐릭터 소개 문구의 크기와 위치 */
+    .different-cards .flip-card-front .character-line {
+        top: auto;
+        bottom: 20px;
+        font-size: 16px;
+    }
+
+    /* 엠버 이름과 소개 문구의 오른쪽 배치 */
+    .ember-group .flip-card-front .character-name,
+    .ember-group .flip-card-front .character-line {
+        right: 4%;
+        left: auto;
+    }
+
+    /* 웨이드 이름과 소개 문구의 왼쪽 배치 */
+    .wade-group .flip-card-front .character-name,
+    .wade-group .flip-card-front .character-line {
+        left: 4%;
+        right: auto;
+    }
+
+    /* 카드 앞면과 뒷면 사이 간격 */
+    .different-cards .flip-card-inner {
+        column-gap: 40px;
+    }
+
+    /* 모바일 카드의 기존 그림자 제거 */
+    .different-cards .flip-card-front {
+        box-shadow: none;
+    }
+
+    /* 엠버 카드 아래 주황색 빛 효과 */
+    .ember-group .flip-card {
+        background: radial-gradient(ellipse 48% 16% at 50% 84%,
+                rgba(221, 65, 14, 0.18),
+                transparent 100%);
+    }
+
+    /* 웨이드 카드 아래 파란색 빛 효과 */
+    .wade-group .flip-card {
+        background: radial-gradient(ellipse 48% 16% at 50% 84%,
+                rgba(45, 110, 240, 0.18),
+                transparent 100%);
+    }
+
+    /* 카드 아래 대사와 출처의 공통 배치 */
+    .different-cards .character-quote,
+    .different-cards .character-credit {
+        position: static;
+        transform: none;
+        width: 100%;
+        max-width: 228px;
+        margin: 0;
+        align-self: flex-start;
+        text-align: left;
+    }
+
+    /* 캐릭터 대사 크기와 줄 간격 */
+    .different-cards .character-quote {
+        font-size: 12px;
+        line-height: 1.59;
+    }
+
+    /* 대사 출처 크기와 여백 */
+    .different-cards .character-credit {
+        margin-top: 8px;
+        font-size: 8px;
+    }
+
+    /* 웨이드 대사와 출처 오른쪽 정렬 */
+    .wade-group .character-quote,
+    .wade-group .character-credit {
+        align-self: flex-end;
+        margin-left: auto;
+        text-align: right;
+    }
+
+    /* 카드의 가로 스크롤을 안내하는 화살표 */
+    .character-group .flip-card::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        right: -16px;
+        width: 8px;
+        height: 8px;
+        border-top: 2px solid white;
+        border-right: 2px solid white;
+        transform: translateY(-50%) rotate(45deg);
+        pointer-events: none;
+    }
+
+    /* 캐릭터 소개 섹션의 전체 높이와 여백 */
+    section#different {
+        height: auto;
+        min-height: 1130px;
+        padding: 80px 20px;
+    }
+
+
+
+    /* ===== WE MEET ===== */
+
+    /* 모바일 섹션 전체 높이와 여백 */
+    section#meet {
+        box-sizing: border-box;
+        height: auto;
+        min-height: 0;
+        padding: 80px 20px;
+    }
+
+    /* 이미지와 텍스트의 세로 배치 */
+    #meet .meet-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    /* 제목, 이미지, 대사의 배치 순서 조절 */
+    #meet .meet-text {
+        display: contents;
+    }
+
+    /* 섹션 제목 크기와 정렬 */
+    #meet .section-title {
+        margin: 0;
+        font-size: 28px;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    /* 설명 문구 크기와 여백 */
+    #meet .section-subtitle {
+        margin: 4px 0 0;
+        font-size: 11px;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    /* 장면 이미지 크기와 배치 순서 */
+    #meet .meet-inner>img {
+        order: 1;
+        align-self: flex-start;
+        display: block;
+        width: 100%;
+        max-width: 318px;
+        height: auto;
+        aspect-ratio: 318 / 224;
+        object-fit: cover;
+        border-radius: 16px;
+        margin-top: 32px;
+    }
+
+    /* 대사 영역 크기와 왼쪽 구분선 */
+    #meet .meet-quote {
+        order: 2;
+        align-self: flex-start;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 273px;
+        margin: 32px 0 0;
+        padding: 0 0 0 16px;
+        border-left: 1px solid white;
+        text-align: left;
+    }
+
+    /* 대사 글자 크기와 줄 간격 */
+    #meet .meet-quote p {
+        margin: 0;
+        font-size: 12px;
+        line-height: 1.59;
+    }
+
+    /* 대사 사이의 간격 */
+    #meet .meet-quote p+p {
+        margin-top: 11px;
+    }
+
+    /* 대사 출처 크기와 굵기 */
+    #meet .meet-quote .meet-credit {
+        font-size: 8px;
+        font-weight: 700;
+    }
+
+
+
+    /* ===== WE UNDERSTAND ===== */
+
+    /* 섹션 전체 크기와 여백 */
+    section#understand {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 80px 0;
+    }
+
+    /* 섹션 제목 영역 가운데 정렬 */
+    #understand .understand-title {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+
+    /* 섹션 제목 크기 */
+    #understand .section-title {
+        margin: 0;
+        font-size: 28px;
+        line-height: 1.25;
+    }
+
+    /* 섹션 설명 문구 크기와 여백 */
+    #understand .section-subtitle {
+        margin: 4px 8px 0;
+        font-size: 11px;
+        line-height: 1.25;
+    }
+
+    /* 장면 카드의 가로 배치 및 스크롤 설정 */
+    #understand .understand-cards {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 16px;
+        width: 100%;
+        margin: 32px 0 0;
+        padding: 0 20px 32px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-padding-inline: 20px;
+    }
+
+    /* 개별 장면 카드의 크기와 스크롤 위치 */
+    #understand .scene-card {
+        flex: 0 0 280px;
+        min-width: 0;
+        height: auto;
+        scroll-snap-align: start;
+    }
+
+    /* 장면 이미지 크기와 모서리 */
+    #understand .scene-card>img {
+        display: block;
+        width: 100%;
+        height: 178px;
+        object-fit: cover;
+        border-radius: 16px;
+    }
+
+    /* 이미지 아래 정보 영역의 배치 */
+    #understand .scene-info {
+        position: static;
+        width: 100%;
+        margin: 16px 0 0;
+        padding: 0;
+        text-align: left;
+    }
+
+    /* 장면 번호의 크기 */
+    #understand .scene-number {
+        font-size: 14px;
+        line-height: 1.25;
+    }
+
+    /* 장면 제목의 크기와 여백 */
+    #understand .scene-info h3 {
+        margin: 12px 0 8px;
+        font-size: 18px;
+        line-height: 1.25;
+    }
+
+    /* 장면 설명의 크기와 줄 간격 */
+    #understand .scene-info p {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.25;
+    }
+
+
+
+    /* ===== WE CAN TOUCH ===== */
+
+    /* 모바일 섹션 높이와 여백 */
+    .touch {
+        height: auto;
+        min-height: 0;
+        padding: 80px 0 0;
+    }
+
+    /* 이미지와 텍스트의 세로 배치 */
+    .touch-visual {
+        height: auto;
+        background: none;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 80px;
+    }
+
+    /* 모바일 장면 이미지 비율과 그라데이션 */
+    .touch-visual::before {
+        position: static;
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 360 / 224;
+
+        background-image:
+            linear-gradient(to bottom,
+                #07060C 0%,
+                transparent 20%,
+                transparent 80%,
+                #07060C 100%),
+            url("../images/touch.png");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    /* 제목과 대사의 위치 및 여백 */
+    .touch-text {
+        position: static;
+        transform: none;
+        width: 100%;
+        padding: 0 20px;
+        margin: 8px 0 0;
+        gap: 12px;
+    }
+
+    /* 모바일 섹션 제목 크기 */
+    .touch-text .section-title {
+        font-size: 28px;
+        line-height: 1.25;
+        margin: 0;
+    }
+
+    /* 대사의 폰트, 크기 및 줄 간격 */
+    .touch-text .touch-quote {
+        font-family: "42dot Sans", sans-serif;
+        font-size: 12px;
+        line-height: 17px;
+        font-weight: 400;
+        margin: 0;
+    }
+
+    /* 대사 출처의 크기와 굵기 */
+    .touch-text .touch-credit {
+        font-size: 7px;
+        line-height: 1.25;
+        font-weight: 400;
+        margin: 0;
+    }
+
+    /* 모바일에서 구분선 이미지 숨기기 */
+    .touch-divider {
+        display: none;
+    }
+
+
+
+    /* ===== SOUND OF US ===== */
+
+    /* 모바일 섹션 크기와 배경 이미지 설정 */
+    .sound {
+        height: auto;
+        min-height: 0;
+        padding: 80px 20px;
+
+        flex-direction: column;
+        align-items: center;
+
+        background-color: #07060C;
+        background-size: 100% 353px;
+        background-position: center 56px;
+    }
+
+    /* 배경 이미지의 그라데이션 효과 */
+    .sound::before {
+        inset: 56px 0 auto;
+        height: 353px;
+
+        background: linear-gradient(to bottom,
+                #07060C 0%,
+                rgba(7, 6, 12, 0.3) 40%,
+                #07060C 100%);
+    }
+
+    /* 앨범과 텍스트의 세로 배치 및 간격 */
+    .sound-inner {
+        width: 100%;
+        height: auto;
+        margin-top: 0;
+
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    /* 앨범 이미지 크기와 비율 유지 */
+    .sound-album {
+        width: 266px;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 266 / 192;
+    }
+
+    /* 노래 정보와 대사의 가운데 정렬 */
+    .sound-text {
+        width: 100%;
+        height: auto;
+        top: 0;
+
+        align-items: center;
+        text-align: center;
+    }
+
+    /* 노래 제목의 크기와 굵기 */
+    .sound-title h2 {
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 1.25;
+        margin: 0;
+    }
+
+    /* 가수 이름의 크기와 여백 */
+    .sound-title p {
+        font-size: 16px;
+        line-height: 1.25;
+        margin: 4px 0 0;
+    }
+
+    /* 대사 영역의 너비와 여백 */
+    .sound-quote {
+        width: 100%;
+        max-width: 256px;
+        margin: 16px 0 0;
+    }
+
+    /* 대사의 글자 크기와 줄 간격 */
+    .sound-quote p {
+        font-size: 12px;
+        line-height: 1.59;
+        font-weight: 400;
+        margin: 0;
+    }
+
+    /* 대사 출처의 크기와 굵기 */
+    .sound-quote .sound-credit {
+        font-size: 7px;
+        line-height: 1.25;
+        font-weight: 400;
+        margin-top: 12px;
+    }
+
+    /* 모바일 유튜브 버튼 크기와 위치 */
+    .round-button.sound-button {
+        width: 128px;
+        height: 32px;
+        font-size: 10px;
+        font-weight: 400;
+        border-width: 1px;
+        margin: 32px 0 0;
+        align-self: center;
+    }
+
+    /* 마지막 엔딩 문구의 크기와 위치 */
+    .sound-ending {
+        position: static;
+        transform: none;
+        width: 100%;
+        font-size: 12px;
+        line-height: 1.25;
+        margin: 104px 0 0;
+        text-align: center;
+    }
+
+
+
+    /* ===== FOOTER ===== */
+
+    /* 모바일 푸터 전체 높이와 여백 */
+    .footer {
+        height: auto;
+        min-height: 0;
+        padding: 48px 20px 40px;
+    }
+
+    /* 푸터 정보 영역의 세로 배치 */
+    .footer-inner {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    /* 영화 정보와 이미지 출처의 공통 너비 */
+    .footer-info,
+    .footer-credits {
+        width: 100%;
+        gap: 0;
+    }
+
+    /* 영화 정보 영역 높이 */
+    .footer-info {
+        min-height: 127px;
+    }
+
+    /* 푸터 로고 크기와 여백 */
+    .footer-logo {
+        width: 80px;
+        margin-bottom: 8px;
+    }
+
+    /* 이미지 출처 영역 높이 */
+    .footer-credits {
+        min-height: 87px;
+    }
+
+    /* 제작자 정보와 버튼의 가로 배치 */
+    .footer-right {
+        width: 100%;
+        min-height: 60px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+    }
+
+    /* 제작자 정보 왼쪽 정렬 */
+    .footer-made {
+        text-align: left;
+    }
+
+    /* 푸터 전체 글자의 공통 스타일 */
+    .footer p {
+        font-size: 12px;
+        line-height: 20px;
+        font-weight: 400;
+        color: #A6A6A6;
+        margin: 0;
+    }
+
+    /* 이미지 출처 제목의 굵기와 여백 */
+    .footer .footer-title {
+        font-weight: 500;
+        margin-bottom: 4px;
+    }
+
+    /* 맨 위로 이동하는 버튼의 크기 */
+    .round-button.back-top {
+        width: 104px;
+        height: 24px;
+        font-size: 10px;
+        font-weight: 400;
+        border-width: 1px;
+        margin: 0;
+        flex-shrink: 0;
+    }
+}
+
+
+
+/* ===== TABLET (768px ~ 1023px) ===== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* 태블릿 헤더 높이와 여백 */
+    .header {
+        height: 64px;
+        padding: 0 24px;
+        gap: 20px;
+    }
+
+    /* 태블릿 로고 크기 */
+    .logo img {
+        width: 120px;
+    }
+
+    /* 메뉴 높이와 간격 */
+    .menu {
+        height: auto;
+        gap: 24px;
+    }
+
+    /* 메뉴 글자 크기 */
+    .menu a {
+        font-size: 16px;
+    }
+
+    /* 메인 배경 높이와 이미지 위치 */
+    .hero {
+        height: 75vh;
+        background-position: center;
+    }
+
+    /* 메인 문구의 위치와 너비 */
+    .hero-content {
+        left: 5%;
+        bottom: 40px;
+        width: 90%;
+    }
+
+    /* 메인 제목 크기 */
+    .hero-content h1 {
+        font-size: 48px;
+        line-height: 1.25;
+    }
+
+    /* 메인 설명 문구 크기 */
+    .hero-content p {
+        font-size: 16px;
+    }
+
+}
+
+/* ===== 중간 화면 크기 대응 ===== */
+
+@media (min-width: 768px) and (max-width: 1919px) {
+
+    /* 화면 크기에 따른 헤더 높이와 여백 */
+    .header {
+        height: clamp(64px, 4.7vw, 90px);
+        padding: 0 3%;
+    }
+
+    /* 화면 크기에 따른 로고 크기 */
+    .logo img {
+        width: 10vw;
+    }
+
+    /* 메뉴 사이 간격과 높이 */
+    .menu {
+        height: auto;
+        gap: 4vw;
+    }
+
+    /* 메뉴 글자 크기 */
+    .menu a {
+        font-size: clamp(12px, 1.25vw, 24px);
+    }
+
+    /* 메인 화면 높이와 이미지 위치 */
+    .hero {
+        height: 100vh;
+        background-position: center 20%;
+    }
+
+    /* 메인 문구의 위치와 너비 */
+    .hero-content {
+        left: 4%;
+        bottom: 3.65vw;
+        width: 90%;
+    }
+
+    /* 메인 제목 크기 조절 */
+    .hero-content h1 {
+        font-size: 4.58vw;
+    }
+
+    /* 메인 설명 문구 크기 조절 */
+    .hero-content p {
+        font-size: 1.3vw;
+    }
+
+    /* 전체 콘텐츠 너비를 화면에 맞추기 */
+    html,
+    body,
+    main,
+    .hero {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* 메인 영역의 가로 넘침 방지 */
+    main {
+        overflow-x: hidden;
+    }
+
+    /* WE ARE DIFFERENT 섹션 여백 조절 */
+    .different {
+        min-height: auto;
+        padding: 100px 24px;
+    }
+
+    /* 섹션 제목 크기 조절 */
+    .section-title {
+        font-size: 4vw;
+    }
+
+    /* 섹션 설명 문구 크기 조절 */
+    .section-subtitle {
+        font-size: 1.6vw;
+    }
+
+    /* 캐릭터 카드 사이 간격 조절 */
+    .different-cards {
+        width: 100%;
+        gap: 5%;
+        margin-top: 140px;
+    }
+
+    /* 캐릭터 카드 전체 너비 조절 */
+    .character-group {
+        width: 42%;
+        max-width: 565px;
+        min-width: 0;
+    }
+
+    /* 기존 카드의 가로세로 비율 유지 */
+    .flip-card {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 565 / 490;
+    }
+
+    /* 카드 모서리 크기 조절 */
+    .flip-card-front,
+    .flip-card-back,
+    .back-image {
+        border-radius: 2vw;
+    }
+
+    /* 엠버 이미지 크기와 위치 조절 */
+    .ember-front .character-image {
+        width: 57%;
+        left: -3.5%;
+        bottom: -20%;
+    }
+
+    /* 웨이드 이미지 크기와 위치 조절 */
+    .wade-front .character-image {
+        width: 67%;
+        right: -10%;
+        bottom: -16%;
+    }
+
+    /* 캐릭터 이름 크기와 위치 조절 */
+    .character-name {
+        font-size: 2.6vw;
+        top: 16%;
+    }
+
+    /* 캐릭터 소개 문구 크기와 위치 조절 */
+    .character-line {
+        font-size: 1.2vw;
+        bottom: 7%;
+    }
+
+    /* 엠버 이름과 소개 문구의 오른쪽 위치 */
+    .ember-front .character-name,
+    .ember-front .character-line {
+        right: 12%;
+    }
+
+    /* 웨이드 이름과 소개 문구의 왼쪽 위치 */
+    .wade-front .character-name,
+    .wade-front .character-line {
+        left: 12%;
+    }
+
+    /* 카드 뒷면 내부 여백 조절 */
+    .back-content {
+        padding: 8%;
+    }
+
+    /* 카드 뒷면 정보 사이 간격 조절 */
+    .back-content-ember,
+    .back-content-wade {
+        column-gap: 8%;
+        row-gap: 3vw;
+    }
+
+    /* 카드 뒷면 제목 크기 조절 */
+    .back-item h4 {
+        font-size: 1.6vw;
+        margin-bottom: 8px;
+    }
+
+    /* 카드 뒷면 본문 크기 조절 */
+    .back-item p {
+        font-size: 1.4vw;
+    }
+
+    /* 캐릭터 대사 너비와 글자 크기 조절 */
+    .character-quote {
+        width: 100%;
+        font-size: 1.6vw;
+        line-height: 1.5;
+        margin-top: 6vw;
+    }
+
+    /* 캐릭터 대사 출처 크기 조절 */
+    .character-credit {
+        font-size: 1.2vw;
+        margin-top: 12px;
+    }
+
+    /* 엠버 대사를 카드 왼쪽에 맞추기 */
+    .ember-group .character-quote,
+    .ember-group .character-credit {
+        left: 0;
+    }
+
+    /* 웨이드 대사를 카드 오른쪽에 맞추기 */
+    .wade-group .character-quote,
+    .wade-group .character-credit {
+        right: 0;
+        text-align: right;
+    }
+
+    /* ===== WE MEET ===== */
+
+    /* 섹션 높이와 상하좌우 여백 조절 */
+    .meet {
+        min-height: auto;
+        padding: 100px 40px;
+    }
+
+    /* 이미지와 텍스트 전체 너비 및 간격 조절 */
+    .meet-inner {
+        width: 100%;
+        max-width: 1505px;
+        gap: 5%;
+    }
+
+    /* 이미지 크기와 기존 비율 유지 */
+    .meet-image {
+        width: 55%;
+        height: auto;
+        aspect-ratio: 824 / 580;
+        border-radius: 2vw;
+    }
+
+    /* 텍스트 영역 너비 조절 */
+    .meet-text {
+        width: 40%;
+        min-width: 0;
+    }
+
+    /* 설명 문구가 자연스럽게 줄바꿈되도록 설정 */
+    .meet-text .section-subtitle {
+        white-space: normal;
+        margin-top: 12px;
+    }
+
+    /* 대사 위쪽 여백 조절 */
+    .meet-quote {
+        margin-top: 3.6vw;
+        padding-left: 12px;
+    }
+
+    /* 대사 글자 크기 조절 */
+    .meet-quote p {
+        font-size: 1.6vw;
+        line-height: 1.5;
+    }
+
+    /* 대사 출처 글자 크기 및 굵기 조절 */
+    .meet-quote .meet-credit {
+        font-size: 1.2vw;
+        font-weight: 600;
+        margin-top: 16px;
+    }
+
+    /* ===== WE UNDERSTAND ===== */
+
+    /* 섹션 전체 높이와 여백 조절 */
+    .understand {
+        height: auto;
+        padding: 100px 0;
+    }
+
+    /* 제목 영역 좌우 여백 설정 */
+    .understand-title {
+        padding: 0 40px;
+    }
+
+    /* 가로 스크롤 영역 크기와 간격 조절 */
+    .understand-cards {
+        width: 100%;
+        margin: 4vw 0 0;
+        padding: 0 5% 40px;
+        gap: 3vw;
+    }
+
+    /* 장면 카드 너비 조절 */
+    .scene-card {
+        width: 40vw;
+        max-width: 706px;
+        flex-shrink: 0;
+    }
+
+    /* 장면 이미지의 기존 비율 유지 */
+    .scene-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 706 / 449;
+        border-radius: 2vw;
+    }
+
+    /* 스크롤바 높이 조절 */
+    .understand-cards::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    /* 스크롤바 좌우 여백 조절 */
+    .understand-cards::-webkit-scrollbar-track {
+        margin-left: 5vw;
+        margin-right: 5vw;
+    }
+
+    /* 장면 번호 크기 조절 */
+    .scene-number {
+        font-size: 1.4vw;
+    }
+
+    /* 장면 제목 크기 조절 */
+    .scene-info h3 {
+        font-size: 2.2vw;
+        line-height: 1.25;
+    }
+
+    /* 장면 설명 글자 크기 조절 */
+    .scene-info p {
+        font-size: 1.6vw;
+        line-height: 1.5;
+    }
+
+    /* ===== WE CAN TOUCH ===== */
+
+    /* 섹션 전체 높이와 여백 조절 */
+    .touch {
+        height: auto;
+        padding: 5vw 0;
+    }
+
+    /* 손 이미지 크기와 비율 유지 */
+    .touch-visual {
+        height: auto;
+        aspect-ratio: 1920 / 1294;
+    }
+
+    /* 텍스트 영역 너비와 간격 조절 */
+    .touch-text {
+        width: 90%;
+        margin-bottom: 3.6vw;
+        gap: 2.5vw;
+    }
+
+    /* 대사 글자 크기 조절 */
+    .touch-quote {
+        font-size: 1.6vw;
+        line-height: 1.5;
+    }
+
+    /* 대사 출처 크기와 굵기 조절 */
+    .touch-credit {
+        font-size: 1.2vw;
+        font-weight: 600;
+    }
+
+    /* 하단 구분선 여백 조절 */
+    .touch-divider {
+        margin-top: 4vw;
+    }
+
+    /* 하단 구분선 크기 조절 */
+    .touch-divider-image {
+        width: 52%;
+        height: auto;
+    }
+
+
+
+    /* ===== SOUND OF US ===== */
+
+    /* 섹션 전체 높이와 여백 조절 */
+    .sound {
+        height: auto;
+        min-height: 54vw;
+        padding: 10vw 5% 12vw;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* 앨범과 텍스트 전체 너비 및 간격 조절 */
+    .sound-inner {
+        width: 100%;
+        height: auto;
+        margin-top: 0;
+        gap: 5%;
+    }
+
+    /* 앨범 이미지 크기와 비율 유지 */
+    .sound-album {
+        width: 59%;
+        height: auto;
+        aspect-ratio: 857 / 619;
+    }
+
+    /* 텍스트 영역 크기 조절 */
+    .sound-text {
+        width: 36%;
+        height: auto;
+        min-width: 0;
+        top: 0;
+    }
+
+    /* 노래 제목 크기 조절 */
+    .sound-title h2 {
+        font-size: 3vw;
+    }
+
+    /* 가수 이름 크기 조절 */
+    .sound-title p {
+        font-size: 1.6vw;
+    }
+
+    /* 대사 위쪽 여백 조절 */
+    .sound-quote {
+        margin-top: 3vw;
+    }
+
+    /* 대사 크기와 줄 간격 조절 */
+    .sound-quote p {
+        font-size: 1.6vw;
+        line-height: 1.5;
+    }
+
+    /* 대사 출처 크기와 여백 조절 */
+    .sound-quote .sound-credit {
+        font-size: 1.2vw;
+        margin-top: 1.5vw;
+    }
+
+    /* 유튜브 버튼 크기 조절 */
+    .sound-button {
+        width: fit-content;
+        max-width: 100%;
+        height: auto;
+        padding: 10px 20px;
+        font-size: 1.4vw;
+        margin-top: 4vw;
+    }
+
+    /* 마지막 엔딩 문구 크기 및 위치 조절 */
+    .sound-ending {
+        position: relative;
+        inset: auto;
+        transform: none;
+        font-size: 1.6vw;
+        margin-top: 8vw;
+    }
+
+
+
+    /* ===== FOOTER ===== */
+
+    /* 푸터 전체 높이와 여백 조절 */
+    .footer {
+        min-height: auto;
+        padding: 8vw 5% 4vw;
+    }
+
+    /* 푸터 내부 영역 정렬 */
+    .footer-inner {
+        height: auto;
+        gap: 3vw;
+        align-items: flex-start;
+    }
+
+    /* 영화 정보와 이미지 출처의 공통 간격 */
+    .footer-info,
+    .footer-credits {
+        gap: 8px;
+    }
+
+    /* 영화 정보 영역 너비 */
+    .footer-info {
+        width: 25%;
+    }
+
+    /* 이미지 출처 영역 너비 */
+    .footer-credits {
+        width: 40%;
+    }
+
+    /* 제작자 정보와 버튼 영역 */
+    .footer-right {
+        width: 25%;
+        gap: 2vw;
+    }
+
+    /* 푸터 로고 크기 조절 */
+    .footer-info img {
+        width: 80px;
+    }
+
+    /* 푸터 글자 크기 조절 */
+    .footer p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /* 상단 이동 버튼 크기 조절 */
+    .footer .round-button {
+        width: fit-content;
+        max-width: 100%;
+        height: auto;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    /* 태블릿 세로 화면의 메인 배경 위치 조정 */
+    @media (min-width: 768px) and (max-width: 1023px) {
+        .hero {
+            background-position: 60% 20%;
+        }
+    }
+
+}

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>elemental</title>
+    <title>Elemental</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +22,7 @@
     <link rel="stylesheet" href="css/responsive.css">
 </head>
 
-<body>
+<body id="top">
     <header class="header">
 
         <a href="#hero" class="logo">
@@ -75,9 +75,18 @@
             <!-- 카드 2개 -->
             <div class="different-cards">
 
-
                 <!-- ===== EMBER ===== -->
                 <div class="character-group ember-group">
+
+                    <div class="ember-effects">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
 
                     <div class="flip-card">
 
@@ -156,6 +165,14 @@
 
                 <!-- ===== WADE ===== -->
                 <div class="character-group wade-group">
+
+                    <div class="water-effects">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
 
                     <div class="flip-card">
 
@@ -386,63 +403,58 @@
                         <p class="sound-credit">— EMBER</p>
                     </div>
 
-                    <a href="#" class="sound-button">
+                    <a class="round-button sound-button" href="https://youtu.be/DwuJeGYlYyw" target="_blank"
+                        rel="noopener noreferrer">
                         ▶ Listen on YouTube
                     </a>
-
-                    <div class="sound-line"></div>
-
-                    <p class="sound-ending">
-                        The story ends, but the feeling stays.
-                    </p>
-
                 </div>
 
             </div>
+            <p class="sound-ending">
+                The story ends, but the feeling stays.
+            </p>
 
         </section>
+    </main>
 
 
 
-        <!-- ===== FOOTER ===== -->
-        <footer class="footer">
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
 
-            <div class="footer-inner">
+        <div class="footer-inner">
 
-                <!-- 왼쪽 -->
-                <div class="footer-info">
-                    <img src="images/logo.png" alt="Elemental" class="footer-logo">
-                    <p>Elemental (2023)</p>
-                    <p>Disney · Pixar</p>
-                    <p>Directed by Peter Sohn</p>
+            <!-- 왼쪽 -->
+            <div class="footer-info">
+                <img src="images/logo.png" alt="Elemental" class="footer-logo">
+                <p>Elemental (2023)</p>
+                <p>Disney · Pixar</p>
+                <p>Directed by Peter Sohn</p>
+            </div>
+
+            <!-- 가운데 -->
+            <div class="footer-credits">
+                <p class="footer-title">IMAGE CREDITS</p>
+                <p>Film stills & poster — Disney · Pixar</p>
+                <p>Backgrounds — Pinterest</p>
+                <p>Album cover — Walt Disney Records</p>
+            </div>
+
+            <!-- 오른쪽 -->
+            <div class="footer-right">
+
+                <div class="footer-made">
+                    <p>Made by Yuri Choi</p>
+                    <p>202520327</p>
                 </div>
 
-                <!-- 가운데 -->
-                <div class="footer-credits">
-                    <p class="footer-title">IMAGE CREDITS</p>
-                    <p>Film stills & poster — Disney · Pixar</p>
-                    <p>Backgrounds — Pinterest</p>
-                    <p>Album cover — Walt Disney Records</p>
-                </div>
-
-                <!-- 오른쪽 -->
-                <div class="footer-right">
-
-                    <div class="footer-made">
-                        <p>Made by Yuri Choi</p>
-                        <p>202520327</p>
-                    </div>
-
-                    <a href="#top" class="back-top">
-                        Back to top ↑
-                    </a>
-
-                </div>
+                <a class="round-button back-top" href="#top">Back to top ↑</a>
 
             </div>
 
-        </footer>
-    </main>
+        </div>
+
+    </footer>
 </body>
 
 </html>

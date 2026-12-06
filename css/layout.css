@@ -140,7 +140,7 @@
     width: 824px;
     height: 580px;
     object-fit: cover;
-    border-radius: 40px;
+    border-radius: 25px;
 }
 
 /* 이미지와 텍스트의 가로 배치 및 간격 */
@@ -357,12 +357,12 @@
 /* 노래 제목, 대사, 버튼의 세로 배치 */
 .sound-text {
     width: 515px;
-    height: 654px;
+    height: 520px;
     display: flex;
     flex-direction: column;
     color: white;
     position: relative;
-    top: 20px;
+    top: 0px;
 }
 
 /* ===== FOOTER ===== */

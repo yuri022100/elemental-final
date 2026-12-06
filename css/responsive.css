@@ -1400,14 +1400,15 @@
         }
     }
 
-    /* 캐릭터 카드 가로 스크롤바 숨기기 */
-    main .different-cards .flip-card-inner {
-        scrollbar-width: none !important;
-    }
+}
 
-    main .different-cards .flip-card-inner::-webkit-scrollbar {
-        display: none !important;
-        height: 0 !important;
-        width: 0 !important;
-    }
+/* 캐릭터 카드 가로 스크롤바 숨기기 */
+main .different-cards .flip-card-inner {
+    scrollbar-width: none !important;
+}
+
+main .different-cards .flip-card-inner::-webkit-scrollbar {
+    display: none !important;
+    height: 0 !important;
+    width: 0 !important;
 }
